@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Students — Zhuolin Qu</title>
+    <meta name="description" content="Resources for students from Zhuolin
+      Qu: research overview, careers in math, and an interactive epidemic game.">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com"
+      crossorigin="">
+    <link
+href="https://fonts.googleapis.com/css2?family=Tangerine&amp;display=swap"
+      rel="stylesheet">
+    <link
+href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@300;400;600&amp;display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zhuolin Qu">
+    <meta property="og:title" content="Students — Zhuolin Qu">
+    <meta property="og:description" content="An interactive epidemic
+      game and talks on careers in math, from Zhuolin Qu at UTSA.">
+    <meta property="og:url"
+      content="https://zhuolinqu.github.io/students.html">
+    <meta property="og:image"
+      content="https://zhuolinqu.github.io/pics/qu-zhuolin.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Students — Zhuolin Qu">
+    <meta name="twitter:description" content="An interactive epidemic
+      game and talks on careers in math, from Zhuolin Qu at UTSA.">
+    <style>
+      /* Styles used only on this page */
+      .page-intro { margin: 0 0 22px 0; line-height: 1.5em; }
+      #content h2.section { margin-top: 26px; }
+      #content h2.section:first-of-type { margin-top: 0; }
+      .section-note { margin: -6px 0 12px 0; color: #777; line-height: 1.5em; }
+
+      .feature-card {
+        display: flex; gap: 18px; align-items: flex-start;
+        border: 1px solid var(--border); border-left: 4px solid var(--accent);
+        background: #FFFEF8; padding: 16px; margin: 0 0 8px 0;
+      }
+      .feature-thumb { flex: 0 0 200px; display: block; line-height: 0; }
+      .feature-thumb { position: relative; width: 200px; height: 112.5px; }
+      .feature-thumb svg, .feature-thumb img {
+        position: relative; width: 200px; height: 112.5px; object-fit: cover;
+        border-radius: 6px; border: 1px solid var(--border); box-sizing: border-box;
+      }
+      .feature-thumb:hover img, .feature-thumb:hover svg { opacity: .85; }
+      .feature-body .meta { margin: -2px 0 8px 0; }
+      .feature-card + h2.section, .questions-box + h2.section { margin-top: 30px; }
+      .feature-body .caveat { font-size: 0.9em; color: #777; font-style: italic; }
+      .questions-box {
+        border: 1px solid var(--border); background: var(--bg-light);
+        padding: 14px 18px 10px; margin: 14px 0 0 0; scroll-margin-top: 20px;
+      }
+      .questions-box h3 {
+        font: normal 150% 'Yanone Kaffeesatz', Arial, sans-serif;
+        color: var(--accent); margin: 0 0 6px 0; padding: 0;
+      }
+      .questions-box p { line-height: 1.5em; margin-bottom: 6px; }
+      .questions-box { padding-bottom: 14px; }
+      .questions-box summary {
+        cursor: pointer; list-style: none; display: flex;
+        align-items: baseline; gap: 10px;
+      }
+      .questions-box summary::-webkit-details-marker { display: none; }
+      .questions-box summary h3 { margin: 0; }
+      .questions-box summary h3::before {
+        content: "\25B8"; display: inline-block; width: 1em;
+        transition: transform .2s;
+      }
+      .questions-box[open] summary h3::before { transform: rotate(90deg); }
+      .questions-box[open] summary { margin-bottom: 8px; }
+      .summary-hint { font-size: 0.85em; color: #999; }
+      .questions-box[open] .summary-hint { display: none; }
+      .questions-box summary:hover h3 { text-decoration: underline; }
+      #content .questions-box ol { margin: 4px 0 10px 22px; }
+      #content .questions-box ol li {
+        line-height: 1.5em; margin: 0 0 8px 0; padding-left: 4px;
+      }
+      .feature-body h3 {
+        font: normal 160% 'Yanone Kaffeesatz', Arial, sans-serif;
+        color: var(--text-dark); margin: 0 0 4px 0; padding: 0;
+      }
+      .feature-body .hook { font-style: italic; color: #777; margin-bottom: 8px; }
+      .feature-body p { line-height: 1.5em; }
+      .feature-body .math { font-size: 0.94em; }
+      #content a.btn {
+        display: inline-block; margin-top: 8px; padding: 7px 16px;
+        background: var(--accent); color: #fff; border-radius: 999px;
+        font-weight: 600; text-decoration: none;
+      }
+      #content a.btn:hover { background: #c73d18; color: #fff; text-decoration: none; }
+
+      .item-title { font-weight: 600; color: var(--text-dark); }
+      .item-links a { margin-left: 2px; }
+
+      @media (max-width: 640px) {
+        .feature-card { flex-direction: column; }
+        .feature-thumb, .feature-thumb svg, .feature-thumb img { width: 100%; height: auto; flex-basis: auto; aspect-ratio: 16 / 9; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#site_content">Skip to main content</a>
+    <div id="main">
+      <div id="header">
+        <div id="logo">
+          <h1>Zhuolin Qu</h1>
+          <div class="slogan"><small><small>It always seems impossible
+                until it's done.&nbsp; <small><small>— Nelson Mandela</small></small></small></small></div>
+        </div>
+        <div id="menubar">
+          <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="updates.html">Updates</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li class="current"><a href="students.html">Students</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="site_content">
+        <div id="content">
+
+          <p class="page-intro">Resources for students: for UTSA math
+            majors, for anyone thinking about studying math, and for
+            anyone curious about what math can do. </p>
+
+          <!-- To add an item, copy one <div class="feature-card"> block.
+               Put slides in files/ and a first-page thumbnail in pics/. -->
+
+          <!-- ═══════════ 1. PROSPECTIVE STUDENTS ═══════════ -->
+          <h2 class="section">For Prospective Students</h2>
+
+          <div class="feature-card">
+            <a class="feature-thumb" target="_blank" rel="noopener"
+href="https://docs.google.com/presentation/d/1eYAKso1nq6GNBagalUpZAVf4q18h5EmuymUAppX4acg/edit?usp=sharing"
+              aria-label="Open the lightning talk slides">
+              <img src="pics/thumb_lightning_talk.png"
+                alt="Title slide: Math Meets Disease: Using Models to
+                Understand and Control Infections">
+            </a>
+            <div class="feature-body">
+              <h3>Math Meets Disease: Using Models to Understand and Control
+                Infections</h3>
+              <p class="meta"><span class="entry-venue">Mathematics
+                  Faculty Lightning Talks, University of Texas at San
+                  Antonio</span> · <span class="entry-date">Sep 2025</span></p>
+              <p>A short overview of my research in mathematical
+                biology, presented to UTSA math majors. If you are
+                thinking about doing research with me, start here, then
+                see the questions below.</p>
+              <a class="btn" target="_blank" rel="noopener"
+href="https://docs.google.com/presentation/d/1eYAKso1nq6GNBagalUpZAVf4q18h5EmuymUAppX4acg/edit?usp=sharing">Slides ▸</a>
+            </div>
+          </div>
+
+          <details class="questions-box" id="questions">
+            <summary><h3>Questions for Prospective Students</h3>
+              <span class="summary-hint">Click to open</span></summary>
+            <p>Thanks for your interest in doing research with me. I
+              usually have several projects going at once, and your
+              answers will help me find one that fits your interests,
+              math preparation, and schedule. There are no right or
+              wrong answers, and a few sentences for each is plenty.</p>
+            <ol>
+              <li>Tell me a little about yourself: your program, where
+                you are in it, and any math courses or experiences you
+                think might be relevant. (A CV or unofficial transcript
+                is welcome if you have one handy, but not required.)</li>
+              <li>What skills are you comfortable with so far? For
+                example: programming (MATLAB, Python, R, or anything
+                else), working with data, linear algebra, or
+                differential equations. It's fine if your list is
+                short.</li>
+              <li>What interests you about research, and what would you
+                like to get out of it? (It's completely okay if you're
+                still figuring this out.)</li>
+              <li>About how many hours per week could you realistically
+                set aside for research this semester? Are there other
+                commitments (classes, work, etc.) I should keep in
+                mind?</li>
+              <li>Just as a heads-up, I like to start with a trial
+                period of a few months with new students. It gives you
+                a chance to see whether the project matches your
+                interests and gives us both a chance to see how we work
+                together.  </li>
+            </ol>
+            <p>Please email your answers to <a
+                href="mailto:zhuolin.qu@utsa.edu?subject=Research%20inquiry">zhuolin.qu@utsa.edu</a>.
+            </p>
+          </details>
+
+          <!-- ═══════════ 2. CAREERS IN MATH ═══════════ -->
+          <h2 class="section">Careers in Math</h2>
+
+          <div class="feature-card">
+            <a class="feature-thumb" href="files/Math_career.pdf"
+              aria-label="Open the career pathways slides">
+              <img src="pics/thumb_math_career.jpg"
+                alt="Title slide: Where can math take you? Career
+                pathways for math majors">
+            </a>
+            <div class="feature-body">
+              <h3>Where can math take you? Career pathways for math
+                majors</h3>
+              <p class="meta"><span class="entry-venue">Science Scholars
+                  Program, University of Texas at San Antonio</span> ·
+                <span class="entry-date">Nov 2026</span></p>
+              <p>A guide for math majors to careers in industry,
+                academia, national labs and K-12 teaching, and which
+                math courses lead where.</p>
+              <p class="caveat">Note: these slides reflect my own
+                perspective and experience, and the K-12 teaching part
+                is brief.</p>
+              <a class="btn" href="files/Math_career.pdf">Slides ▸</a>
+            </div>
+          </div>
+
+          <!-- ═══════════ 3. OUTREACH ═══════════ -->
+          <h2 class="section">Outreach</h2>
+
+          <div class="feature-card">
+            <a class="feature-thumb" href="zombie/index.html"
+              aria-label="Play Zombie Outbreak">
+              <svg viewBox="0 0 200 112.5" role="img"
+                aria-label="Illustration of a town at night: cream dots
+                are people, green dots are zombies, blue rings are
+                vaccinated people.">
+                <rect width="200" height="112.5" fill="#12203A"/>
+                <g fill="#F4E6CC">
+                  <circle cx="22" cy="20" r="4"/><circle cx="48" cy="36" r="4"/>
+                  <circle cx="30" cy="62" r="4"/><circle cx="66" cy="86" r="4"/>
+                  <circle cx="92" cy="18" r="4"/><circle cx="160" cy="22" r="4"/>
+                  <circle cx="182" cy="50" r="4"/><circle cx="150" cy="98" r="4"/>
+                  <circle cx="118" cy="50" r="4"/><circle cx="104" cy="74" r="4"/>
+                  <circle cx="186" cy="96" r="4"/>
+                </g>
+                <circle cx="142" cy="66" r="24" fill="#5EA8FF"
+                  fill-opacity=".14" stroke="#5EA8FF" stroke-width="1.5"/>
+                <g fill="#F4E6CC" stroke="#5EA8FF" stroke-width="2">
+                  <circle cx="134" cy="60" r="4"/><circle cx="152" cy="70" r="4"/>
+                  <circle cx="140" cy="80" r="4"/>
+                </g>
+                <g fill="#93D24B" stroke="#2F5A12" stroke-width="1.2">
+                  <circle cx="72" cy="52" r="5.5"/><circle cx="86" cy="68" r="5.5"/>
+                  <circle cx="58" cy="70" r="5.5"/>
+                </g>
+                <text x="10" y="106" font-size="11" font-weight="700"
+                  fill="#93D24B" font-family="system-ui, sans-serif">ZOMBIE OUTBREAK</text>
+              </svg>
+            </a>
+            <div class="feature-body">
+              <h3>Zombie Outbreak: can you save the town?</h3>
+              <p class="hook">A zombie is about to appear in town. You
+                have 6 vaccines.</p>
+              <p>An interactive epidemic game I made for UTSA Day
+                student recruitment. Tap the map to place vaccines, then
+                compare your outbreak with what happens when nobody is
+                vaccinated. </p>
+              <p class="math">The game includes a short section on the
+                math behind it: a compartment model, the basic reproduction number
+                <em>R</em>₀, and the herd immunity.</p>
+              <a class="btn" href="zombie/index.html">Play the game ▸</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div id="footer">
+        <nav class="footer-links"> <a href="index.html">Home</a> <a
+            href="updates.html">Updates</a> <a href="research.html">Research</a>
+          <a href="publications.html">Publications</a> <a
+            href="teaching.html">Teaching</a> <a href="students.html">Students</a>
+          <a href="files/CV_Qu.pdf">CV</a>
+        </nav>
+        <p>Copyright © Zhuolin Qu &nbsp;·&nbsp; <a
+            href="mailto:zhuolin.qu@utsa.edu">zhuolin.qu@utsa.edu</a></p>
+      </div>
+    </div>
+    <a href="#" id="back-to-top" aria-label="Back to top">⇧</a>
+    <script>
+      // Open the questions automatically when the link ends in #questions
+      (function () {
+        function openQ() {
+          if (location.hash === "#questions") {
+            var q = document.getElementById("questions");
+            q.open = true; q.scrollIntoView();
+          }
+        }
+        openQ(); window.addEventListener("hashchange", openQ);
+      })();
+      // Back-to-top button (this page doesn't load site.js)
+      (function () {
+        var btn = document.getElementById("back-to-top");
+        window.addEventListener("scroll", function () {
+          btn.classList.toggle("visible", window.scrollY > 400);
+        });
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      })();
+    </script>
+  </body>
+</html>
