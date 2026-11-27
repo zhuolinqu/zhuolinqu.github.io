@@ -505,3 +505,91 @@ ol.pub-list li {
   .tab .tablinks { width: 160px; height: 160px; margin: 10px; }
   #back-to-top { bottom: 16px; right: 16px; }
 }
+
+/* ── Feature cards (Students & Research pages) ─────────────── */
+.page-intro { margin: 0 0 22px 0; line-height: 1.5em; }
+#contentf h2.section { margin-top: 26px; }
+#contentf h2.section:first-of-type { margin-top: 0; }
+.feature-card + h2.section { margin-top: 30px; }
+
+.feature-card {
+  display: flex; gap: 18px; align-items: flex-start;
+  border: 1px solid var(--border); border-left: 4px solid var(--accent);
+  background: #FFFEF8; padding: 16px; margin: 0 0 8px 0;
+}
+.feature-card + .feature-card { margin-top: 12px; }
+.feature-thumb {
+  flex: 0 0 200px; display: block; line-height: 0;
+  position: relative; width: 200px; height: 112.5px;
+}
+.feature-thumb svg, .feature-thumb img {
+  position: relative; width: 200px; height: 112.5px; object-fit: cover;
+  border-radius: 6px; border: 1px solid var(--border); box-sizing: border-box;
+}
+.feature-thumb:hover img, .feature-thumb:hover svg { opacity: .85; }
+/* square thumbnails (research figures) */
+.feature-thumb.square { flex-basis: 150px; width: 150px; height: 150px; }
+.feature-thumb.square img { width: 150px; height: 150px; }
+
+.feature-body h3 {
+  font: normal 160% 'Yanone Kaffeesatz', Arial, sans-serif;
+  color: var(--text-dark); margin: 0 0 4px 0; padding: 0;
+}
+.feature-body p { line-height: 1.5em; }
+.feature-body .meta { margin: -2px 0 8px 0; }
+
+#content a.btn, #contentf a.btn {
+  display: inline-block; margin-top: 8px; padding: 7px 16px;
+  background: var(--accent); color: #fff; border-radius: 999px;
+  font-weight: 600; text-decoration: none;
+}
+#content a.btn:hover, #contentf a.btn:hover {
+  background: #c73d18; color: #fff; text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .feature-card { flex-direction: column; }
+  .feature-thumb, .feature-thumb svg, .feature-thumb img {
+    width: 100%; height: auto; flex-basis: auto; aspect-ratio: 16 / 9;
+  }
+  .feature-thumb.square, .feature-thumb.square img {
+    width: 200px; height: 200px; aspect-ratio: 1 / 1;
+  }
+}
+
+/* ── Project pages (Project_*.html) ────────────────────────── */
+.project-page p { padding-bottom: 12px; line-height: 1.35em; }
+.project-page h2, .project-page h3 { margin-top: 22px; }
+.project-page > h2:first-child,
+.project-page > .back-link + h2 { margin-top: 0; }
+.project-page h5 { line-height: 1.3em; }
+.project-page ul li p { padding-bottom: 2px; }
+.project-page .back-link { padding-bottom: 14px; font-size: 0.92em; }
+.project-page .back-link a { text-decoration: none; }
+.project-page .back-link a:hover { text-decoration: underline; }
+#header.no-menu { height: 110px; }
+@media (max-width: 980px) { #header.no-menu { height: auto; } }
+.project-page .pub-footnote { font-size: 0.88em; color: #888; padding-top: 4px; }
+
+/* presentation thumbnails on project pages */
+.pres-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px; margin: 4px 0 18px 0;
+}
+@media (max-width: 700px) { .pres-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .pres-grid { grid-template-columns: 1fr; } }
+#contentf a.pres-card {
+  display: flex; flex-direction: column; text-decoration: none; color: var(--text);
+}
+.pres-thumb {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 4 / 3; background: #fff; border: 1px solid var(--border);
+  border-radius: 6px; overflow: hidden; margin-bottom: 6px;
+}
+.pres-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.pres-card:hover .pres-thumb { border-color: var(--accent); }
+.pres-title { font-size: 0.9em; line-height: 1.3em; color: var(--text-dark); }
+.pres-card:hover .pres-title { color: var(--accent); }
+.pres-meta { font-size: 0.8em; color: #888; margin-top: 3px; }
+/* species names inside italic captions switch back to upright */
+.project-page h5 em { font-style: normal; }

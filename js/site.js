@@ -141,6 +141,33 @@
     renderPaperList(allPapers, document.getElementById("publications-container"));
   }
 
+  // ── Research project pages: related publications ─────────
+  // <div data-project-papers="wolbachia"></div> lists every paper in
+  // updates-data.js whose  projects: [...]  includes that key.
+  function renderProjectPapers() {
+    if (!window.siteData) return;
+    document.querySelectorAll("[data-project-papers]").forEach(container => {
+      const key = container.getAttribute("data-project-papers");
+      const papers = sortByDate(siteData.entries.filter(e =>
+        e.type === "paper" && Array.isArray(e.projects) && e.projects.includes(key)));
+      if (papers.length === 0) return;
+      let html = "<ul>";
+      papers.forEach(p => {
+        const titlePart = p.link ? `<a href="${p.link}">${p.title}</a>` : p.title;
+        html += "<li><p>";
+        if (p.authors) html += `${p.authors}<br>`;
+        html += titlePart;
+        if (p.venue) html += `<br><em>${p.venue}</em>`;
+        html += extraLinks(p);
+        html += "</p></li>";
+      });
+      html += "</ul>";
+      if (papers.some(p => (p.authors || "").includes("*")))
+        html += `<p class="pub-footnote">* denotes equal contribution</p>`;
+      container.innerHTML = html;
+    });
+  }
+
   // ── Automate "last update" date ──────────────────────────
   function renderLastUpdate() {
     const el = document.getElementById("last-update-date");
@@ -187,6 +214,7 @@
     renderUpcoming();
     renderEntries("all");
     renderPublications();
+    renderProjectPapers();
     renderLastUpdate();
     setActiveNav();
     setupBackToTop();

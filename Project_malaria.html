@@ -25,31 +25,17 @@
   <body>
     <a class="skip-link" href="#site_content">Skip to main content</a>
     <div id="main">
-      <div id="header">
+      <div id="header" class="no-menu">
         <div id="logo">
           <h1>Zhuolin Qu</h1>
           <div class="slogan"><small><small>It always seems impossible
-                until it's done.&nbsp; <small><small>-- Nelson Mandela</small></small></small></small></div>
-        </div>
-        <div id="menubar">
-          <ul id="menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="updates.html">Updates</a></li>
-            <li class="current"><a href="research.html">Research</a></li>
-            <li><a href="publications.html">Publications</a></li>
-            <li><a href="teaching.html">Teaching</a></li>
-            <li><a href="students.html">Students</a></li>
-          </ul>
+                until it's done.&nbsp; <small><small>— Nelson Mandela</small></small></small></small></div>
         </div>
       </div>
       <div id="site_content">
-        <div id="contentf">
-          <p>
-            <meta http-equiv="Content-Type" content="text/html;
-              charset=UTF-8">
-          </p>
-          <h2>Modeling malaria immunity<br>
-          </h2>
+        <div id="contentf" class="project-page">
+          <p class="back-link"><a href="research.html">&larr; Back to Research</a></p>
+          <h2>Modeling malaria immunity</h2>
           <p><span class="fontstyle0">Malaria is one of the deadliest
               infectious diseases globally, causing hundreds of
               thousands of deaths each year. It disproportionately
@@ -57,8 +43,7 @@
               occurring in under-fives. Individuals acquire protection
               from disease through repeated exposure, and this immunity
               plays a crucial role in the dynamics of malaria
-              spread.&nbsp; <br>
-              <br>
+              spread. <br>
             </span></p>
           <h3>Age-structured PDE model: vector-host epidemiological
             dynamics + immunity dynamics</h3>
@@ -69,12 +54,10 @@
                 model that couples the human-mosquito transmission
                 dynamics with immunity dynamics. It also captures the
                 corresponding feedback on the epidemiological parameters
-                (in blue circles: rho, phi, psi).<br>
-              </h5>
+                (in blue circles: rho, phi, psi).</h5>
             </div>
             <img loading="lazy" src="pics/Screenshot_8.png"
-              alt="Malaria immunity model simulation result" width="352" height="299"> &nbsp; &nbsp; &nbsp;
-            &nbsp; &nbsp; &nbsp; <img loading="lazy"
+              alt="Malaria immunity model simulation result" width="352" height="299"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img loading="lazy"
               src="pics/Screenshot_9.png" alt="Age-structured malaria simulation result" width="356"
               height="299"><br>
             <div align="left">
@@ -85,7 +68,6 @@
                 Kenya. Vaccination lowers the severe disease cases
                 before 3 y.o. and slightly increases that number for
                 older ages.</h5>
-              <br>
             </div>
           </div>
           <h3>Collaborators</h3>
@@ -93,22 +75,8 @@
               href="https://personal.math.vt.edu/lchilds/">Lauren Childs</a>,
             Virginia Tech<br>
             <a href="https://www.cedholm.com/">Christina
-
-
-
-
-
-
-
               Edholm</a>, Scripps College<br>
             <a href="https://denispatterson.com/">Denis
-
-
-
-
-
-
-
               Patterson</a>, Durham University<br>
             <a
               href="https://search.asu.edu/profile/4442225">Joan Ponce</a>,
@@ -118,54 +86,23 @@
               Prosper</a>, University of Tennessee, Knoxville<br>
             <a
               href="https://slihongzhao.github.io/">Lihong Zhao</a>,
-            Virginia Tech<br>
-          </p>
-          <p><br>
-          </p>
+            Kennesaw State University</p>
           <h3>Related Publications</h3>
-          <ul>
-            <li>
-              <p>Zhuolin Qu*, Denis Patterson*, Lihong Zhao, Joan Ponce,
-                Christina Edholm, Olivia Feldman, and Lauren Childs<a
-href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012988"><br>
-                  Mathematical modeling of malaria vaccination with
-                  seasonality and immune feedback</a> *denotes equal
-                contribution<i><br>
-                  PLOS Computational Biology</i> (2025), 21(5); e1012988</p>
-            </li>
-            <li>
-              <p>Zhuolin Qu*, Denis Patterson*, Lauren Childs, Christina
-                Edholm, Joan Ponce, Olivia Prosper, and Lihong Zhao<a
-                 
-href="publications/Qu%20et%20al-malaria-SIAP.pdf"><br>
-                  Modeling
-                  Immunity to Malaria with an Age-Structured PDE
-                  Framework</a> *denotes equal contribution <i><br>
-                  SIAM Journal on Applied Mathematics</i>, 83.3, (2023),
-                1098-1125.</p>
-            </li>
-          </ul>
-          <p><br>
-            <a
-href="presentations/2022_slides_malaria.pdf">Presentation
-
-
-
-
-
-              Slides</a></p>
-          <p><br>
-            <a href="research.html">Back to All
-              Research</a><br>
-            <br>
+          <div data-project-papers="malaria"></div>
+          <h3>Presentations</h3>
+          <div class="pres-grid">
+            <a class="pres-card" href="presentations/2022_slides_malaria.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2022_slides_malaria.jpg"
+                  alt="First page: Modeling immunity to malaria with an age-structured PDE framework"></span>
+              <span class="pres-title">Modeling immunity to malaria with an age-structured PDE framework</span>
+              <span class="pres-meta">Slides · 2022</span>
+            </a>
+          </div>
+          <p><a href="research.html">Back to All
+              Research</a>
           </p>
         </div>
       </div>
-    </div>
-    <br>
-    <div align="center">
-      <h3><br>
-      </h3>
       <div id="footer">
         <nav class="footer-links">
           <a href="index.html">Home</a>
@@ -177,7 +114,8 @@ href="presentations/2022_slides_malaria.pdf">Presentation
         </nav>
         <p>Copyright &copy; Zhuolin Qu &nbsp;&middot;&nbsp; <a href="mailto:zhuolin.qu@utsa.edu">zhuolin.qu@utsa.edu</a></p>
       </div>
-        <a href="#" id="back-to-top" aria-label="Back to top">&#8679;</a>
+    </div>
+    <a href="#" id="back-to-top" aria-label="Back to top">&#8679;</a>
     <script src="js/updates-data.js"></script>
     <script src="js/site.js"></script>
   </body>

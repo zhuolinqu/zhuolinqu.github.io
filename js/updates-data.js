@@ -16,6 +16,8 @@
 //      year: YYYY,         e.g. 2026
 //      type: "talk",       "talk" | "paper" | "grant" | "news"
 //      authors: "A, B, and C",   include for papers, delete for other types
+//      projects: ["wolbachia"],  papers only: also list on a research project page
+//                          ("wolbachia" | "std" | "malaria" | "pde") — DELETE if none
 //      title: "...",
 //      venue: "...",
 //      link: "...",        URL — DELETE this line if no link
@@ -89,6 +91,7 @@ var siteData = {
     },
 	{
       date: "2026-06", year: 2026, type: "paper", highlight: true,
+      projects: ["wolbachia"],
       authors: "Zhuolin Qu and Tong Wu",
       title: "Multistage spatial model for informing release of <em>Wolbachia</em>-infected mosquitoes as disease control",
       venue: "Royal Society Open Science, (2026), 13 (6): 251724",
@@ -128,6 +131,7 @@ var siteData = {
     // ── 2025 ─────────────────────────────────────────────
     {
       date: "2025-12", year: 2025, type: "paper",
+      projects: ["wolbachia"],
       authors: "Daniela Florez, Ricardo Cortez, James M. Hyman, and Zhuolin Qu",
       title: "Improving <em>Wolbachia</em>-based control programs in urban settings: insights from spatial modeling",
       venue: "PLOS Neglected Tropical Diseases, (2025), 19(12): e0013787",
@@ -142,6 +146,7 @@ var siteData = {
     },
     {
       date: "2025-09", year: 2025, type: "paper",
+      projects: ["wolbachia","malaria"],
       authors: "Zhuolin Qu and Lauren Childs",
       title: "Assessing the impact of the <em>Wolbachia</em>-based control of malaria",
       venue: "Mathematical Biosciences, (2025), 109466",
@@ -155,6 +160,7 @@ var siteData = {
     },
     {
       date: "2025-05", year: 2025, type: "paper", highlight: true,
+      projects: ["malaria"],
       authors: "Zhuolin Qu*, Denis Patterson*, Lihong Zhao, Joan Ponce, Christina Edholm, Olivia Feldman, and Lauren Childs",
       title: "Mathematical modeling of malaria vaccination with seasonality and immune feedback",
       venue: "PLOS Computational Biology, (2025), 21(5): e1012988",
@@ -328,15 +334,17 @@ var siteData = {
     },
     {
       date: "2023-01", year: 2023, type: "paper",
+      projects: ["malaria"],
       authors: "Zhuolin Qu*, Denis Patterson*, Lauren Childs, Christina Edholm, Joan Ponce, Olivia Prosper, and Lihong Zhao",
       title: "Modeling immunity to malaria with an age-structured PDE framework",
-      venue: "SIAM Journal on Applied Mathematics (2023)",
+      venue: "SIAM Journal on Applied Mathematics, (2023), 83(3): 1098&ndash;1125",
       link: "publications/Qu et al-malaria-SIAP.pdf"
     },
 
 
     {
       date: "2023-03", year: 2023, type: "paper",
+      projects: ["wolbachia"],
       authors: "Daniela Florez, Alyssa Young, Kerlly J. Bernabe, James M. Hyman, and Zhuolin Qu",
       title: "Modeling sustained transmission of <em>Wolbachia</em> among <em>Anopheles</em> mosquitoes: implications for malaria control in Haiti",
       venue: "Tropical Medicine and Infectious Disease, (2023), 8(3): 162",
@@ -344,6 +352,7 @@ var siteData = {
     },
     {
       date: "2022-06", year: 2022, type: "paper",
+      projects: ["wolbachia"],
       authors: "Zhuolin Qu, Tong Wu, and James M. Hyman",
       title: "Modeling spatial waves of <em>Wolbachia</em> invasion for controlling mosquito-borne diseases",
       venue: "SIAM Journal on Applied Mathematics, (2022), 82(6): 1903&ndash;1929",
@@ -358,6 +367,7 @@ var siteData = {
     },
     {
       date: "2021-09", year: 2021, type: "paper",
+      projects: ["std"],
       authors: "Charles Stoecker, Alisha Monette, Zhuolin Qu, Norine Schmidt, Megan Clare Craig-Kuh, and Patricia Kissinger",
       title: "Cost effectiveness of Check It: a novel community-based Chlamydia screening and expedited treatment program for young Black men",
       venue: "Clinical Infectious Diseases (2021): ciab818",
@@ -365,6 +375,7 @@ var siteData = {
     },
     {
       date: "2021-06", year: 2021, type: "paper",
+      projects: ["std"],
       authors: "Asma Azizi, Jeremy Dewar, Zhuolin Qu, and James M. Hyman",
       title: "Using an agent-based sexual-network model to guide mitigation efforts for controlling Chlamydia",
       venue: "Epidemics, (2021), 35: 100456",
@@ -372,6 +383,7 @@ var siteData = {
     },
     {
       date: "2021-04", year: 2021, type: "paper",
+      projects: ["std"],
       authors: "Asma Azizi, Zhuolin Qu, Bryan Lewis, and James M. Hyman",
       title: "Generating a heterosexual bipartite network embedded in social network",
       venue: "Applied Network Science, (2021), 6: 30",
@@ -393,6 +405,7 @@ var siteData = {
     },
     {
       date: "2018-01", year: 2018, type: "paper",
+      projects: ["wolbachia"],
       authors: "Zhuolin Qu, Ling Xue, and James M. Hyman",
       title: "Modeling the transmission of <em>Wolbachia</em> in mosquitoes for controlling mosquito-borne diseases",
       venue: "SIAM Journal on Applied Mathematics, (2018), 78: 826&ndash;852",
@@ -434,7 +447,7 @@ var siteData = {
     },
     {
       date: "2022-04", year: 2022, type: "news",
-      title: "Invited colloquium on Wolbachia modeling at The Fields Institute: Mathematics for Public Health",
+      title: "Invited colloquium on <em>Wolbachia</em> modeling at The Fields Institute: Mathematics for Public Health",
       venue: "Fields Institute, Toronto",
       link: "https://youtu.be/wgiFBmkJgJ0",
       note: "Recording on YouTube"
@@ -471,6 +484,7 @@ var siteData = {
     },
     {
       date: "2021-01", year: 2021, type: "paper",
+      projects: ["std"],
       authors: "Zhuolin Qu, Asma Azizi, Norine Schmidt, Megan Craig-Kuhn, Charles Stoecker, James Hyman, and Patricia Kissinger",
       title: "Effect of screening young men for Chlamydia trachomatis on the rates among women",
       venue: "BMJ Open, (2021), 11: e040789",
@@ -498,6 +512,7 @@ var siteData = {
     },
     {
       date: "2019-09", year: 2019, type: "paper",
+      projects: ["wolbachia"],
       authors: "Zhuolin Qu and James M. Hyman",
       title: "Generating a hierarchy of reduced models for a system of differential equations modeling the spread of <em>Wolbachia</em> in mosquitoes",
       venue: "SIAM Journal on Applied Mathematics, (2019), 79: 1675–1699",
@@ -521,7 +536,7 @@ var siteData = {
     },
     {
       date: "2019-01", year: 2019, type: "news",
-      title: "Wolbachia mosquito research reported by Forbes Magazine",
+      title: "<em>Wolbachia</em> mosquito research reported by Forbes Magazine",
       venue: "Forbes",
       link: "https://www.forbes.com/sites/rachelcrowell/2019/01/14/something-more-pleasant-than-the-government-shutdown-math-based-mosquito-control/"
     },
@@ -547,6 +562,7 @@ var siteData = {
     // These appear only on the Publications page, not in the Updates feed.
     {
       date: "2022-06", year: 2022, type: "paper", field: "numerical",
+      projects: ["pde"],
       authors: "Zhuolin Qu, Alexander Kurganov, and Tong Wu",
       title: "Well-balanced positivity preserving adaptive moving mesh central-upwind schemes for the Saint-Venant system",
       venue: "ESAIM: Mathematical Modelling and Numerical Analysis, (2022), 56: 1327&ndash;1360",
@@ -554,6 +570,7 @@ var siteData = {
     },
     {
       date: "2021-01", year: 2021, type: "paper", field: "numerical",
+      projects: ["pde"],
       authors: "Zhuolin Qu, Alexander Kurganov, Olga Rozanova, and Tong Wu",
       title: "Adaptive moving mesh central-upwind schemes for hyperbolic system of PDEs: applications to compressible Euler equations and granular hydrodynamics",
       venue: "Communications on Applied Mathematics and Computation, (2021), 3: 445&ndash;479",
@@ -561,6 +578,7 @@ var siteData = {
     },
     {
       date: "2015-10", year: 2015, type: "paper", field: "numerical",
+      projects: ["pde"],
       authors: "Yuanzhen Cheng, Alexander Kurganov, Zhuolin Qu, and Tao Tang",
       title: "Fast and stable explicit operator splitting methods for phase-field models",
       venue: "Journal of Computational Physics, (2015) 303: 45&ndash;65",
@@ -568,6 +586,7 @@ var siteData = {
     },
     {
       date: "2015-08", year: 2015, type: "paper", field: "numerical",
+      projects: ["pde"],
       authors: "Chiu-Yen Kao, Alexander Kurganov, Zhuolin Qu, and Ying Wang",
       title: "A fast explicit operator splitting method for modified Buckley-Leverett equations",
       venue: "Journal of Scientific Computing, (2015), 64: 837&ndash;857",
@@ -575,6 +594,7 @@ var siteData = {
     },
     {
       date: "2013-01", year: 2013, type: "paper", field: "numerical",
+      projects: ["pde"],
       authors: "Alina Chertock, Alexander Kurganov, Zhuolin Qu, and Tong Wu",
       title: "Three-layer approximation of two-layer shallow water equations",
       venue: "Mathematical Modeling and Analysis, (2013), 18: 675&ndash;693",

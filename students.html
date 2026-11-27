@@ -31,34 +31,18 @@ href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@300;400;60
     <meta name="twitter:description" content="An interactive epidemic
       game and talks on careers in math, from Zhuolin Qu at UTSA.">
     <style>
-      /* Styles used only on this page */
-      .page-intro { margin: 0 0 22px 0; line-height: 1.5em; }
-      #contentf h2.section { margin-top: 26px; }
-      #contentf h2.section:first-of-type { margin-top: 0; }
+      /* Styles used only on this page (shared card styles are in style/style.css) */
       .section-note { margin: -6px 0 12px 0; color: #777; line-height: 1.5em; }
 
-      .feature-card {
-        display: flex; gap: 18px; align-items: flex-start;
-        border: 1px solid var(--border); border-left: 4px solid var(--accent);
-        background: #FFFEF8; padding: 16px; margin: 0 0 8px 0;
-      }
-      .feature-thumb { flex: 0 0 200px; display: block; line-height: 0; }
-      .feature-thumb { position: relative; width: 200px; height: 112.5px; }
-      .feature-thumb svg, .feature-thumb img {
-        position: relative; width: 200px; height: 112.5px; object-fit: cover;
-        border-radius: 6px; border: 1px solid var(--border); box-sizing: border-box;
-      }
-      .feature-thumb:hover img, .feature-thumb:hover svg { opacity: .85; }
-      .feature-body .meta { margin: -2px 0 8px 0; }
-      .feature-card + h2.section, .questions-box + h2.section { margin-top: 30px; }
+      .questions-box + h2.section { margin-top: 30px; }
       .feature-body .caveat { font-size: 0.9em; color: #777; font-style: italic; }
       .questions-box {
         border: 1px solid var(--border); background: var(--bg-light);
         padding: 14px 18px 10px; margin: 14px 0 0 0; scroll-margin-top: 20px;
       }
       .questions-box h3 {
-        font: normal 150% 'Yanone Kaffeesatz', Arial, sans-serif;
-        color: var(--accent); margin: 0 0 6px 0; padding: 0;
+        font: normal 140% 'Yanone Kaffeesatz', Arial, sans-serif;
+        color: var(--text-dark); margin: 0 0 6px 0; padding: 0;
       }
       .questions-box p { line-height: 1.5em; margin-bottom: 6px; }
       .questions-box { padding-bottom: 14px; }
@@ -70,6 +54,7 @@ href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@300;400;60
       .questions-box summary h3 { margin: 0; }
       .questions-box summary h3::before {
         content: "\25B8"; display: inline-block; width: 1em;
+        color: #999;
         transition: transform .2s;
       }
       .questions-box[open] summary h3::before { transform: rotate(90deg); }
@@ -81,27 +66,11 @@ href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@300;400;60
       #contentf .questions-box ol li {
         line-height: 1.5em; margin: 0 0 8px 0; padding-left: 4px;
       }
-      .feature-body h3 {
-        font: normal 160% 'Yanone Kaffeesatz', Arial, sans-serif;
-        color: var(--text-dark); margin: 0 0 4px 0; padding: 0;
-      }
       .feature-body .hook { font-style: italic; color: #777; margin-bottom: 8px; }
-      .feature-body p { line-height: 1.5em; }
       .feature-body .math { font-size: 0.94em; }
-      #contentf a.btn {
-        display: inline-block; margin-top: 8px; padding: 7px 16px;
-        background: var(--accent); color: #fff; border-radius: 999px;
-        font-weight: 600; text-decoration: none;
-      }
-      #contentf a.btn:hover { background: #c73d18; color: #fff; text-decoration: none; }
 
       .item-title { font-weight: 600; color: var(--text-dark); }
       .item-links a { margin-left: 2px; }
-
-      @media (max-width: 640px) {
-        .feature-card { flex-direction: column; }
-        .feature-thumb, .feature-thumb svg, .feature-thumb img { width: 100%; height: auto; flex-basis: auto; aspect-ratio: 16 / 9; }
-      }
     </style>
   </head>
   <body>

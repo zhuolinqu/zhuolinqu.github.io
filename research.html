@@ -44,26 +44,93 @@
       </div>
       <div id="site_content">
         <div id="contentf">
-          <h2>Research Projects</h2>
-          <p>Click a project to learn more.</p>
-          <div class="tab">
-            <a href="Project_Wolbachia.html" class="tablinks"
-               style="background-image:url(pics/main_W.png)">
-              <div>Wolbachia-based Controls for Mosquito-borne Diseases</div>
+
+          <p class="page-intro">My research uses mathematical models,
+            analysis, and numerical simulation to understand and control
+            infectious diseases, with a focus on mosquito-borne
+            diseases. Click a project to learn more.</p>
+
+          <!-- To add a project, copy one <div class="feature-card"> block.
+               Thumbnails are square images in pics/ (about 320x320). -->
+
+          <!-- ═══════════ INFECTIOUS DISEASE MODELING ═══════════ -->
+          <h2 class="section">Infectious Disease Modeling</h2>
+
+          <div class="feature-card">
+            <a class="feature-thumb square" href="Project_Wolbachia.html"
+              aria-label="Wolbachia project">
+              <img src="pics/thumb_research_wolbachia.jpg"
+                alt="Cartoon of a Wolbachia bacterium and a mosquito">
             </a>
-            <a href="Project_STD.html" class="tablinks"
-               style="background-image:url(pics/main_network.png)">
-              <div>Network-based Model for Sexually Transmitted Diseases</div>
-            </a>
-            <a href="Project_malaria.html" class="tablinks"
-               style="background-image:url(pics/main_malaria.png)">
-              <div>Age-structured Malaria Modeling</div>
-            </a>
-            <a href="Project_NumericalPDE.html" class="tablinks"
-               style="background-image:url(pics/main_PDE.png)">
-              <div>Numerical Methods for Nonlinear PDEs</div>
-            </a>
+            <div class="feature-body">
+              <h3><em>Wolbachia</em>-based Controls for Mosquito-borne Diseases</h3>
+              <p><em>Wolbachia</em> is a natural bacterium that reduces the ability
+                of <em>Aedes aegypti</em> mosquitoes to spread Zika and
+                dengue. We build multiscale models of <em>Wolbachia</em> spread,
+                from a detailed 9-ODE model for predictions and
+                simulations to reduced models for analytical
+                understanding.</p>
+              <a class="btn" href="Project_Wolbachia.html">Learn more ▸</a>
+            </div>
           </div>
+
+           <div class="feature-card">
+            <a class="feature-thumb square" href="Project_malaria.html"
+              aria-label="Malaria project">
+              <img src="pics/thumb_research_malaria.jpg"
+                alt="Illustration of malaria transmission between a
+                mosquito and people of different ages">
+            </a>
+            <div class="feature-body">
+              <h3>Age-structured Malaria Modeling</h3>
+              <p>An age-structured PDE model that couples human–mosquito
+                transmission with immunity acquired through repeated
+                exposure, to study how immunity depends on age and
+                transmission level and how interventions such as
+                vaccination change disease burden.</p>
+              <a class="btn" href="Project_malaria.html">Learn more ▸</a>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <a class="feature-thumb square" href="Project_STD.html"
+              aria-label="Sexually transmitted disease network project">
+              <img src="pics/thumb_research_std.jpg"
+                alt="Simulated chlamydia spread on a sexual contact
+                network: infected people in red, susceptible in green">
+            </a>
+            <div class="feature-body">
+              <h3>Network-based Model for Sexually Transmitted Diseases</h3>
+              <p>A stochastic, individual-based model of chlamydia
+                spreading on dynamic sexual networks, developed with the
+                Tulane School of Public Health to evaluate how screening
+                high-risk men can reduce chlamydia prevalence in
+                women.</p>
+              <a class="btn" href="Project_STD.html">Learn more ▸</a>
+            </div>
+          </div>
+
+         
+
+          <!-- ═══════════ NUMERICAL METHODS ═══════════ -->
+          <h2 class="section">Numerical Methods</h2>
+
+          <div class="feature-card">
+            <a class="feature-thumb square" href="Project_NumericalPDE.html"
+              aria-label="Numerical PDE project">
+              <img src="pics/thumb_research_pde.jpg"
+                alt="Pattern from a phase field simulation">
+            </a>
+            <div class="feature-body">
+              <h3>Numerical Methods for Nonlinear PDEs</h3>
+              <p>Fast operator splitting methods for nonlinear PDEs,
+                with applications to phase field models (such as the
+                Cahn–Hilliard and molecular beam epitaxy equations) and
+                Buckley–Leverett equations.</p>
+              <a class="btn" href="Project_NumericalPDE.html">Learn more ▸</a>
+            </div>
+          </div>
+
         </div>
       </div>
       <div id="footer">

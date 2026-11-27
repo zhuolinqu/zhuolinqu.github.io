@@ -26,59 +26,40 @@
   <body>
     <a class="skip-link" href="#site_content">Skip to main content</a>
     <div id="main">
-      <div id="header">
+      <div id="header" class="no-menu">
         <div id="logo">
           <h1>Zhuolin Qu</h1>
           <div class="slogan"><small><small>It always seems impossible
-                until it's done.&nbsp; <small><small>-- Nelson Mandela</small></small></small></small></div>
-        </div>
-        <div id="menubar">
-          <ul id="menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="updates.html">Updates</a></li>
-            <li class="current"><a href="research.html">Research</a></li>
-            <li><a href="publications.html">Publications</a></li>
-            <li><a href="teaching.html">Teaching</a></li>
-            <li><a href="students.html">Students</a></li>
-          </ul>
+                until it's done.&nbsp; <small><small>— Nelson Mandela</small></small></small></small></div>
         </div>
       </div>
       <div id="site_content">
-        <div id="contentf">
-          <p>
-            <meta http-equiv="Content-Type" content="text/html;
-              charset=UTF-8">
-          </p>
-          <h2>Numerical methods for PDEs<br>
-          </h2>
+        <div id="contentf" class="project-page">
+          <p class="back-link"><a href="research.html">&larr; Back to Research</a></p>
+          <h2>Numerical methods for PDEs</h2>
           <p>While most of my recent research is on modeling infectious
             diseases, I have extensive experience in developing
-            numerical methods for nonlinear PDEs. </p>
-          <br>
-          <h3> Fast operator splitting methods for nonlinear PDEs</h3>
+            numerical methods for nonlinear PDEs.</p>
+          <h3>Fast operator splitting methods for nonlinear PDEs</h3>
           <p>The operator splitting methods are divide-and-conquer
             strategies to solve the PDEs with operators of different
             natures. The main idea is to decompose a complex equation
             into simpler sub-equations, which provides great flexibility
             in choosing different numerical methods for each
-            sub-problem.<br>
-            <br>
-          </p>
+            sub-problem.</p>
           <h2>Phase Field Models</h2>
           <p>Phase-field models are mathematical models for interfacial
             phenomena. They were originally derived for the
             microstructure evolution and phase transition, and they have
             been extended to many other physical phenomena, such as the
             growth of cancerous tumors, phase separation of block
-            copolymers, and dewetting and rupture of thin liquid films.<br>
-            <br>
-          </p>
-          <p> The <b>molecular beam epitaxy</b> (MBE) equation with
+            copolymers, and dewetting and rupture of thin liquid films.</p>
+          <p>The <b>molecular beam epitaxy</b> (MBE) equation with
             slop selection $$ u_{t}=-\delta \Delta^{2} u+\nabla
             \cdot\left(|\nabla u|^{2} \nabla u-\nabla u\right), \quad
             \delta&gt;0.$$ The <b>Cahn-Hilliard</b> equation $$
-            u_{t}=-\delta \Delta^{2} u+\Delta\left(u^{3}-u\right),&nbsp;
-            \quad \delta&gt;0.$$ </p>
+            u_{t}=-\delta \Delta^{2} u+\Delta\left(u^{3}-u\right),
+            \quad \delta&gt;0.$$</p>
           <div align="center"><img loading="lazy" src="pics/Screenshot_2.png" alt="Computational simulation result"
               height="200" width="282" align="top">&nbsp;&nbsp; <img
               src="pics/Screenshot_3.png" alt="Computational simulation result" height="200"
@@ -88,12 +69,12 @@
               deposition of a crystalline overlayer on a crystalline
               substrate. <b>Right:</b> Phase separation (Cahn-Hilliard
               equation): two components of a binary fluid spontaneously
-              separate and form domains pure in each component </h5>
+              separate and form domains pure in each component</h5>
           </div>
           <div align="center"><img loading="lazy" src="pics/Screenshot_4.png" alt="Computational simulation result"
               height="200" width="526" align="top"><img
               src="pics/Screenshot_5.png" alt="Computational simulation result" height="200"
-              width="234" align="top"><br>
+              width="234" align="top">
           </div>
           <h5 align="left"><b>Left and middle: </b>Solution of 2-D MBE
             equation subject to a random initial data (uniformly
@@ -109,47 +90,34 @@
             Cahn-Hilliard equation in time, subject to a non-mean-zero
             initial condition. <b>Right:</b> Adaptive time-stepping is
             used to speed up the computation while still accurately
-            captures different stages of phase separation.<br>
-          </h5>
-          <br>
+            captures different stages of phase separation.</h5>
           <h2>Buckley-Leverett Equations</h2>
           <p>In fluid dynamics, the Buckley-Leverett (BL) equation is a
             model for two-phase flow in porous medium. The modified
             Buckley-Leverett (MBL) has considered the dynamic capillary
             pressure that results from difference in the pressures of
             the two phases. One application for MBL is on secondary
-            recovery by water-drive in oil reservoir simulation.<br>
-            <br>
-          </p>
-          <p> Rotational Modified BL (MBL) equation in 2-D <br>
+            recovery by water-drive in oil reservoir simulation.</p>
+          <p>Rotational Modified BL (MBL) equation in 2-D <br>
             $$u_t + \nabla\cdot\left(\vec{V}{\displaystyle
             \frac{u^2}{u^2+M(1-u)^2}}\right) = \varepsilon\,\Delta\,u +
             \varepsilon^2\tau \Delta u_t,\quad \vec{V}=[y,-x] , \quad
-            \varepsilon&gt;0, \quad \tau&gt;0.$$ </p>
-          <h2 align="center"><img loading="lazy" alt="Computational simulation result" src="pics/Screenshot_1.png"
-              height="300" width="482" align="top"></h2>
+            \varepsilon&gt;0, \quad \tau&gt;0.$$</p>
+          <div align="center"><img loading="lazy" alt="Computational simulation result" src="pics/Screenshot_1.png"
+              height="300" width="482" align="top"></div>
           <h5>Comparison of numerical solutions for BL (top row) and MBL
             (bottom row) equations. Initial condition is a smooth 2-D
             Gaussian function cut off by a plateau. <b>Left: </b>View
             from the top<b>. R</b><b>ight:</b> 3-D view. The numerical
             solution for the MBL equation reproduces the non-monotone
-            profile observed in experiments.<br>
-          </h5>
+            profile observed in experiments.</h5>
           <h3>Collaborators</h3>
           <p><a
               href="https://scholar.google.com/citations?user=cmJDXyQAAAAJ&amp;hl=en">Alexander
-
-
-
-
               Kurganov</a> (Southern University of Science and
             Technology, China) <br>
             <a
               href="https://scholar.google.com/citations?user=RM6TOsUAAAAJ&amp;hl=en">Tao
-
-
-
-
               Tang</a> (Southern University of Science and Technology,
             China) <br>
             <a href="http://www1.cmc.edu/pages/faculty/CKao/">Chiu-Yen
@@ -157,24 +125,53 @@
             <a href="http://www2.math.ou.edu/%7Ewang/">Ying Wang</a>
             (University of Oklahoma) <br>
             <a href="https://www.linkedin.com/in/yuanzhencheng/">Yuanzheng
-
-
-
-
-              Cheng</a> (Goldman Sachs)<br>
+              Cheng</a> (Goldman Sachs)</p>
+          <h3>Related Publications</h3>
+          <div data-project-papers="pde"></div>
+          <h3>Presentations</h3>
+          <div class="pres-grid">
+            <a class="pres-card" href="presentations/2016_slides_PhD_defense.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2016_slides_PhD_defense.jpg"
+                  alt="First page: Fast operator splitting methods for nonlinear PDEs"></span>
+              <span class="pres-title">Fast operator splitting methods for nonlinear PDEs</span>
+              <span class="pres-meta">Slides · PhD defense · 2016</span>
+            </a>
+            <a class="pres-card" href="presentations/2015_slides_IMACS_phase_field.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2015_slides_IMACS_phase_field.jpg"
+                  alt="First page: A fast and stable explicit operator splitting method for phase-field models"></span>
+              <span class="pres-title">A fast and stable explicit operator splitting method for phase-field models</span>
+              <span class="pres-meta">Slides · IMACS · 2015</span>
+            </a>
+            <a class="pres-card" href="presentations/2015_poster_KI-Net_phase_field.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2015_poster_KI-Net_phase_field.jpg"
+                  alt="First page: Fast and stable explicit operator splitting methods for phase-field models"></span>
+              <span class="pres-title">Fast and stable explicit operator splitting methods for phase-field models</span>
+              <span class="pres-meta">Poster · KI-Net · 2015</span>
+            </a>
+            <a class="pres-card" href="presentations/2015_slides_LANL_voronoi.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2015_slides_LANL_voronoi.jpg"
+                  alt="First page: Efficient, scalable, and parallelized computation of geometric coefficients for HPC finite volume based subsurface flow and transport solvers"></span>
+              <span class="pres-title">Efficient, scalable, and parallelized computation of geometric coefficients for HPC finite volume based subsurface flow and transport solvers</span>
+              <span class="pres-meta">Slides · LANL · 2015</span>
+            </a>
+            <a class="pres-card" href="presentations/2015_poster_LANL_voronoi.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2015_poster_LANL_voronoi.jpg"
+                  alt="First page: Optimizing the computations of geometric coefficients for discrete fracture networks (DFN) of high density"></span>
+              <span class="pres-title">Optimizing the computations of geometric coefficients for discrete fracture networks (DFN) of high density</span>
+              <span class="pres-meta">Poster · LANL · 2015</span>
+            </a>
+            <a class="pres-card" href="presentations/2014_slides_Tulane_MBL.pdf">
+              <span class="pres-thumb"><img loading="lazy" src="pics/presentations/2014_slides_Tulane_MBL.jpg"
+                  alt="First page: A fast explicit operator splitting method for modified Buckley–Leverett equations"></span>
+              <span class="pres-title">A fast explicit operator splitting method for modified Buckley&ndash;Leverett equations</span>
+              <span class="pres-meta">Slides · Tulane · 2014</span>
+            </a>
+          </div>
+          <p><a href="research.html">Back to All
+              Research</a>
           </p>
-          <p><br>
-            <a href="research.html">Back to All
-              Research</a><br>
-          </p>
-          <br>
         </div>
       </div>
-      <br>
-    </div>
-    <div align="center">
-      <h3><br>
-      </h3>
       <div id="footer">
         <nav class="footer-links">
           <a href="index.html">Home</a>
@@ -186,7 +183,8 @@
         </nav>
         <p>Copyright &copy; Zhuolin Qu &nbsp;&middot;&nbsp; <a href="mailto:zhuolin.qu@utsa.edu">zhuolin.qu@utsa.edu</a></p>
       </div>
-        <a href="#" id="back-to-top" aria-label="Back to top">&#8679;</a>
+    </div>
+    <a href="#" id="back-to-top" aria-label="Back to top">&#8679;</a>
     <script src="js/updates-data.js"></script>
     <script src="js/site.js"></script>
   </body>
