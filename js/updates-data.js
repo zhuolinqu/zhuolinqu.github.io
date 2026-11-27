@@ -42,23 +42,23 @@ var siteData = {
   // ── UPCOMING TALKS & CONFERENCES ─────────────────────────
   // Add upcoming events here. Remove them once they've passed
   // (or move them into "entries" below as type: "talk").
-  upcoming: [
+  upcoming: [  
     {
-      title: "Malaria in Children: Seasonal Prevention, Acquired Immunity and Drug Resistance",
-      venue: "AIM SQuaRE",
-      date: "September 21-25, 2026"
-    },
-    {
-      title: "2026 AMS Fall Western Sectional Meeting",
-      venue: "Arizona State University, Tempe, AZ",
-      date: "November 7-8, 2026",
-      link: "https://www.ams.org/meetings/sectional/2335_program.html"
-    }, 
-   {
       title: "SIAM Conference on Computational Science and Engineering",
       venue: "Pittsburgh, Pennsylvania",
       date: "February 22–26, 2027",
       link: "https://www.siam.org/conferences-events/siam-conferences/cse27/"
+    },
+    {
+      title: "Data-Informed Analysis of Malaria Vector Species Replacement: Modeling IRS-Driven Population Shifts in Uganda",
+      venue: "Collaborate @ ICERM",
+      date: "May 23–27 , 2027",
+    },
+   {
+      title: "SIAM Conference on Applications of Dynamical Systems",
+      venue: "Atlanta, Georgia",
+      date: "May 23–27 , 2027",
+      link: "https://www.siam.org/conferences-events/siam-conferences/ds27/"
     }
   ],
 
@@ -66,6 +66,22 @@ var siteData = {
   entries: [
 
     // ── 2026 ─────────────────────────────────────────────
+    {
+      date: "2026-11", year: 2026, type: "news", highlight: true,
+      title: "I am selected as the Faculty Mentor for a Focus Interest Group on Career in Math",
+      venue: "College of Sciences, University of Texas at San Antonio",
+    },
+    {
+      date: "2026-11", year: 2026, type: "talk",
+      title: "Science Scholars Program: Career pathways for math majors",
+      venue: "University of Texas at San Antonio",
+    },
+    {
+      date: "2026-11", year: 2026, type: "talk",
+      title: "2026 AMS Fall Western Sectional Meeting",
+      venue: "Arizona State University, Tempe, AZ",
+      link: "https://www.ams.org/meetings/sectional/2335_program.html"
+    }, 
    {
       date: "2026-06", year: 2026, type: "grant", highlight: true,
       title: "Received travel grant from Collaborate @ ICERM: Data-Informed Analysis of Malaria Vector Species Replacement: Modeling IRS-Driven Population Shifts in Uganda",
@@ -118,10 +134,10 @@ var siteData = {
       link: "https://doi.org/10.1371/journal.pntd.0013787"
     },
     {
-      date: "2025-10", year: 2025, type: "paper",
+      date: "2026-02", year: 2026, type: "paper",
       authors: "Asma Azizi, Zhuolin Qu, and Caner Kazanci",
       title: "How human behavior drives the balance of symptomatic and asymptomatic cases in emerging infections",
-      venue: "Mathematical Biosciences, (2025), 109601",
+      venue: "Mathematical Biosciences, (2026), 109601",
       link: "publications/Azizi-Qu-Kazanci-Behavior.pdf"
     },
     {
