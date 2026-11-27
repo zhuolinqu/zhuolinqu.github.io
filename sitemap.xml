@@ -27,6 +27,11 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://zhuolinqu.github.io/students.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://zhuolinqu.github.io/Project_Wolbachia.html</loc>
     <lastmod>2026-06-01</lastmod>
     <priority>0.70</priority>
