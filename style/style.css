@@ -593,3 +593,6 @@ ol.pub-list li {
 .pres-meta { font-size: 0.8em; color: #888; margin-top: 3px; }
 /* species names inside italic captions switch back to upright */
 .project-page h5 em { font-style: normal; }
+
+/* legend under "Journal publications" (e.g., * denotes equal contribution) */
+.pub-legend { font-size: 0.88em; color: #888; margin: -8px 0 10px 0; }

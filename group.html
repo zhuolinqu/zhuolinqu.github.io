@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Research Group — Zhuolin Qu</title>
+    <meta name="description" content="Current students and alumni of
+      Zhuolin Qu's mathematical biology research group at UTSA.">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com"
+      crossorigin="">
+    <link
+href="https://fonts.googleapis.com/css2?family=Tangerine&amp;display=swap"
+      rel="stylesheet">
+    <link
+href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@300;400;600&amp;display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style/style.css">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zhuolin Qu">
+    <meta property="og:title" content="Research Group — Zhuolin Qu">
+    <meta property="og:description" content="Current students and alumni
+      of Zhuolin Qu's mathematical biology research group at UTSA.">
+    <meta property="og:url"
+      content="https://zhuolinqu.github.io/group.html">
+    <meta property="og:image"
+      content="https://zhuolinqu.github.io/pics/qu-zhuolin.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Research Group — Zhuolin Qu">
+    <meta name="twitter:description" content="Current students and alumni
+      of Zhuolin Qu's mathematical biology research group at UTSA.">
+    <style>
+      /* Styles used only on this page (shared card styles are in style/style.css) */
+
+      /* ── Current members: full cards ── */
+      .member-card {
+        display: flex; gap: 20px; align-items: flex-start;
+        border: 1px solid var(--border); border-left: 4px solid var(--accent);
+        background: #FFFEF8; padding: 16px; margin: 0 0 12px 0;
+      }
+      .member-photo {
+        flex: 0 0 140px; width: 140px; height: 140px; object-fit: cover; object-position: 50% 20%;
+        border-radius: 6px; border: 1px solid var(--border); box-sizing: border-box;
+      }
+      .member-body { flex: 1; min-width: 0; }
+      .member-body h3 {
+        font: normal 160% 'Yanone Kaffeesatz', Arial, sans-serif;
+        color: var(--text-dark); margin: 0 0 2px 0; padding: 0;
+      }
+      .member-meta { color: #777; margin: 0 0 8px 0; line-height: 1.4em; }
+      .member-role { color: var(--text-dark); font-weight: 600; }
+      .member-project { line-height: 1.5em; margin-bottom: 4px; }
+
+
+      #contentf ul.member-outputs { margin: 4px 0 6px 0; }
+      #contentf ul.member-outputs li {
+        font-size: 0.92em; margin: 0 0 2px 0; padding: 0 0 2px 22px;
+        line-height: 1.4em;
+      }
+
+      .member-links { margin-top: 6px; }
+      #contentf .member-links a {
+        display: inline-block; margin: 0 6px 4px 0; padding: 3px 12px;
+        font-size: 0.88em; border: 1px solid var(--border); border-radius: 999px;
+        background: var(--bg-light); color: var(--text-dark); text-decoration: none;
+      }
+      #contentf .member-links a:hover { border-color: var(--accent); color: var(--accent); }
+
+      .photo-placeholder {
+        display: flex; align-items: center; justify-content: center;
+        background: #EFEDE6; color: #A8A397;
+        font: normal 300% 'Yanone Kaffeesatz', Arial, sans-serif;
+      }
+
+      /* ── Alumni: compact rows ── */
+      .alumni-row {
+        display: flex; gap: 20px; align-items: flex-start;
+        padding: 12px 0; border-bottom: 1px dotted var(--border);
+      }
+      .alumni-row:last-child { border-bottom: 0; }
+      .alumni-photo {
+        flex: 0 0 140px; width: 140px; height: 140px; object-fit: cover; object-position: 50% 20%;
+        border-radius: 6px; border: 1px solid var(--border); box-sizing: border-box;
+      }
+      .alumni-row { padding: 16px 0 16px 21px; }
+      .alumni-body { flex: 1; min-width: 0; }
+      .alumni-body p { line-height: 1.45em; padding-bottom: 2px; }
+      .alumni-name strong { color: var(--text-dark); font-size: 1.05em; }
+      .alumni-name .member-meta { margin: 0; }
+      .alumni-status .label { font-weight: 600; color: var(--accent); }
+      .alumni-project { font-size: 0.94em; color: #666; }
+      .alumni-body .member-links { margin-top: 4px; }
+
+      /* ── Section spacing ── */
+      #contentf #alumni-section h2.section,
+      #contentf #alumni-section + h2.section { margin-top: 30px; }
+
+      /* ── Join box ── */
+      .join-box {
+        border: 1px solid var(--border); background: var(--bg-light);
+        padding: 14px 18px; margin: 6px 0 10px 0; line-height: 1.5em;
+      }
+
+      @media (max-width: 640px) {
+        .member-card { flex-direction: column; }
+        .member-photo { width: 160px; height: 160px; flex-basis: auto; }
+        .alumni-row { flex-direction: column; }
+        .alumni-photo { width: 160px; height: 160px; flex-basis: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#site_content">Skip to main content</a>
+    <div id="main">
+      <div id="header">
+        <div id="logo">
+          <h1>Zhuolin Qu</h1>
+          <div class="slogan"><small><small>It always seems impossible
+                until it's done.&nbsp; <small><small>— Nelson Mandela</small></small></small></small></div>
+        </div>
+        <div id="menubar">
+          <ul id="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="updates.html">Updates</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li class="current"><a href="group.html">My Group</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="students.html">For Students</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="site_content">
+        <div id="contentf">
+
+          <!-- People are listed from js/group-data.js — edit that file,
+               not this page. -->
+
+          <h2 class="section">Current Members</h2>
+          <div id="current-container"></div>
+
+          <div id="alumni-section">
+            <h2 class="section">Alumni</h2>
+            <div id="alumni-container"></div>
+          </div>
+
+          <h2 class="section">Join the Group</h2>
+          <div class="join-box">
+            <p>I'm always glad to hear from UTSA students interested in
+              research. Start with <a href="students.html#prospective">For
+              Prospective Students</a>, then answer the questions there and email
+              your answers to <a
+                href="mailto:zhuolin.qu@utsa.edu?subject=Research%20inquiry">zhuolin.qu@utsa.edu</a>.</p>
+          </div>
+
+        </div>
+      </div>
+      <div id="footer">
+        <nav class="footer-links"> <a href="index.html">Home</a> <a
+            href="updates.html">Updates</a> <a href="research.html">Research</a> <a href="group.html">My Group</a>
+          <a href="publications.html">Publications</a> <a
+            href="teaching.html">Teaching</a>
+          <a href="students.html">For Students</a>
+          <a href="files/CV_Qu.pdf">CV</a>
+        </nav>
+        <p>Copyright © Zhuolin Qu &nbsp;·&nbsp; <a
+            href="mailto:zhuolin.qu@utsa.edu">zhuolin.qu@utsa.edu</a></p>
+      </div>
+    </div>
+    <a href="#" id="back-to-top" aria-label="Back to top">⇧</a>
+    <script src="js/group-data.js"></script>
+    <script src="js/group.js"></script>
+  </body>
+</html>

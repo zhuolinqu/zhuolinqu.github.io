@@ -119,19 +119,26 @@
   }
 
   // ── Publications page ────────────────────────────────────
+  // Bold my name in author lists (keeps a trailing * for equal contribution)
+  function boldMe(authors) {
+    return authors.replace(/Zhuolin Qu(\*?)/g, "<strong>Zhuolin Qu$1</strong>");
+  }
+
   function renderPaperList(papers, container) {
     if (!container || papers.length === 0) return;
-    let html = "<ol class=\"pub-list\">";
+    let html = "<ol class=\"pub-list\" reversed>";   // newest = highest number; numbers stay fixed
     papers.forEach(p => {
       const titlePart = p.link ? `<a href="${p.link}">${p.title}</a>` : p.title;
       html += `<li>`;
       html += `<span class="pub-title">${titlePart}</span>`;
-      if (p.authors) html += `<br><span class="pub-authors">${p.authors}</span>`;
+      if (p.authors) html += `<br><span class="pub-authors">${boldMe(p.authors)}</span>`;
       if (p.venue)   html += `<br><em class="pub-venue">${p.venue}</em>`;
       html += extraLinks(p);
       html += `</li>`;
     });
     html += "</ol>";
+    if (papers.some(p => (p.authors || "").includes("*")))
+      html = `<p class="pub-legend">* denotes equal contribution</p>` + html;
     container.innerHTML = html;
   }
 
@@ -155,7 +162,7 @@
       papers.forEach(p => {
         const titlePart = p.link ? `<a href="${p.link}">${p.title}</a>` : p.title;
         html += "<li><p>";
-        if (p.authors) html += `${p.authors}<br>`;
+        if (p.authors) html += `${boldMe(p.authors)}<br>`;
         html += titlePart;
         if (p.venue) html += `<br><em>${p.venue}</em>`;
         html += extraLinks(p);
